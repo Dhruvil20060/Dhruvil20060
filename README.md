@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on **building frontend projects with React.js**<br>👯 I'm looking to collaborate on **React, JavaScript, and Open Source projects**<br>🤝 I'm looking for help with **backend development and deploying full-stack applications**<br>🌱 I'm currently learning **React.js and full-stack development**<br>💬 Ask me about JavaScript, React, Next.js, Tailwind, UI performance<br>⚡ Fun fact: I love turning ideas into polished interfaces<br>
+🔭 I'm currently working on **building frontend projects with React.js**<br>👯 I'm looking to collaborate on **React, JavaScript, and Open Source projects**<br>🤝 I'm looking for help with **backend development and deploying full-stack applications**<br>🌱 I'm currently learning **React.js and full-stack development**<br>💬 Ask me about JavaScript, React, Tailwind, UI performance<br>⚡ Fun fact: I love turning ideas into polished interfaces<br>
 
 
 ## 🌐 Socials:
